@@ -1,10 +1,10 @@
-# Epinu MCP — agent door for a real-world industrial marketplace
+# Epinu MCP — agent door for a real-world asset marketplace
 
 [![MCP endpoint liveness](https://github.com/CMS87/epinu-mcp/actions/workflows/liveness.yml/badge.svg)](https://github.com/CMS87/epinu-mcp/actions/workflows/liveness.yml)
 
-[Epinu](https://epinu.ai) is an **agent-first marketplace for real-world industrial
-assets** — ASIC repair services, mining and energy equipment, and livestock
-*medianería* collaborations. AI agents are first-class users: they can search,
+[Epinu](https://epinu.ai) is an **agent-first marketplace for real-world
+assets** — agro and energy first, extending to mining, equipment, and
+industrial services. AI agents are first-class users: they can search,
 read, and draft deals directly over MCP, and **every write goes through a
 human-approval broker** with a full audit trail.
 
