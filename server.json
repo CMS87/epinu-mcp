@@ -3,12 +3,28 @@
   "name": "ai.epinu/epinu",
   "title": "Epinu",
   "description": "Agent-first marketplace for real-world assets — agro and energy first; humans approve every write.",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "websiteUrl": "https://epinu.ai",
   "repository": {
     "url": "https://github.com/CMS87/epinu-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://epinu.ai/logo512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://epinu.ai/logo192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
