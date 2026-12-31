@@ -205,3 +205,19 @@ additional scoped read tools, and the proposal tools (`marketplace_listing_creat
 `project_create`, `proposals_list_my`, …). Writes **never execute
 directly** — see the [README](README.md#the-interesting-part-writes-never-execute)
 and [examples/walkthrough.md](examples/walkthrough.md).
+
+### Authenticated listing status tools
+
+These tools require an `epagt_` token with the corresponding listing scopes.
+`marketplace_listing_update` accepts `{listing_id, status: "paused" | "archived"}`
+for a status-only change; do not combine `status` with content fields.
+`marketplace_listing_publish` accepts `{listing_id}` and proposes restoring a
+paused or archived listing to `active`. Legacy listings missing state or
+municipality can still be restored; the proposal carries the review warning
+`listing_location_missing`.
+
+Use `marketplace_listings_list_my` to find the authenticated owner's archived
+listings (for example, filter by `status: "archived"`). All these writes create
+pending proposals and take effect only after human approval. The proposal
+snapshot includes listing status, and concurrent changes require acknowledgment
+during review (`driftPolicy: require_acknowledgment`).
